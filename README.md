@@ -15,7 +15,7 @@
 
 ### `> whoami`
 
-Full-stack engineer based in Accra, building AI-powered products with TypeScript, React, and Node.js. Three years in, with a recent focus on shipping AI features that hold up in production — RAG pipelines, LLM deployments with content guardrails, and async job systems on RabbitMQ.
+Full-stack engineer based in Accra, building AI-powered products with TypeScript, React, and Node.js. Over 4 years in, with a recent focus on shipping AI features that hold up in production — RAG pipelines, LLM deployments with content guardrails, and async job systems on RabbitMQ.
 
 I learn by building. Currently picking up Unity on the side because game development has been on my list for a while.
 
