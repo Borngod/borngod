@@ -1,8 +1,14 @@
 <img src="assets/header.svg" width="100%" alt="Bernard Appiah, Full-Stack AI Engineer, Accra, Ghana" />
 
-Full-stack AI engineer with five years of commercial experience delivering production software. I design and develop AI-powered products, from the user interface and backend services to cloud deployment, monitoring and security.
+I'm a full-stack AI engineer with five years of experience building products across hiring, finance, education and now music.
 
-**Available for full-stack, AI and platform engineering roles, remote or in Accra.**
+I led a team of three that took a job portal from an idea to a live product, then co-founded a fintech platform as CTO to help traders spot the mistakes costing them money. From there, I moved into AI. I built an AI course generator for a learning management system (LMS), where writing a single course by hand used to take hours. It has now generated over 500 courses. Then I built an AI interviewer that screened over 200 job candidates. I recently built the system a driving school runs on, covering its lessons, instructors and payments, and it has processed over GHS 3.8 million so far.
+
+Right now, my focus is independent artists on the come-up. They can make a great song, but many don't know where to promote it, what to post or how to plan a release. Very few AI tools are built to help musicians, so that's what I'm building at Tunepact, from song analysis and lyrics to cover art and lyric videos. Next is an AI agent that will act as their music manager.
+
+None of this helps anyone if it goes down or leaks their data, so I handle the DevOps too. I build the CI/CD pipelines that take code from development to production, scan Docker images for leaked secrets and known vulnerabilities (CVEs), and monitor uptime, logs and server resources once the app is live.
+
+**Available for full-stack, AI and platform engineering roles. Remote, in Accra, or open to relocation.**
 
 [appiahbernard42@gmail.com](mailto:appiahbernard42@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bernard-appiah360)
 
@@ -30,30 +36,30 @@ Full-stack AI engineer with five years of commercial experience delivering produ
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://app.craft.ambylon.com/"><img src="assets/ambylon-craft.svg" width="100%" alt="Ambylon Craft" /></a>
-<h3><a href="https://app.craft.ambylon.com/">Ambylon Craft</a></h3>
-<p>Course authoring platform for online learning.</p>
-<p><b>Contribution:</b> developed the AI course generation system, which produces a structured, editable course from a single prompt.</p>
+<a href="https://tunepact.com/"><img src="assets/tunepact.svg" width="100%" alt="Tunepact" /></a>
+<h3><a href="https://tunepact.com/">Tunepact</a></h3>
+<p><b>For independent artists on the come-up</b></p>
+<p>A new artist can have a great song and still not know where to promote it or what to post. I'm building the AI that guides them. Song DNA analyses a track and shows who it's likely to reach. Other tools help them write lyrics and create cover art and lyric videos, and a smart calendar reminds them what to do and when. Next is an AI agent that works as their music manager.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://bridgelabs.tech/"><img src="assets/bridge-labs.svg" width="100%" alt="Bridge Labs" /></a>
-<h3><a href="https://bridgelabs.tech/">Bridge Labs</a></h3>
-<p>Interview platform for recruiters and job seekers.</p>
-<p><b>Contribution:</b> developed the AI interviewer, which conducts interviews, asks follow-up questions and returns a structured score.</p>
+<a href="https://app.craft.ambylon.com/"><img src="assets/ambylon-craft.svg" width="100%" alt="Ambylon Craft" /></a>
+<h3><a href="https://app.craft.ambylon.com/">Ambylon Craft</a></h3>
+<p><b>For course creators and training teams</b></p>
+<p>Writing a course by hand takes hours. I built the AI engine that turns one prompt into a complete course, so authors start with a full draft they can edit and publish. It has generated over 500 courses.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://tunepact.com/"><img src="assets/tunepact.svg" width="100%" alt="Tunepact" /></a>
-<h3><a href="https://tunepact.com/">Tunepact</a></h3>
-<p>Music marketing platform for independent artists.</p>
-<p><b>Contribution:</b> developed the AI tooling for song analysis and visual content creation.</p>
+<a href="https://bridgelabs.tech/"><img src="assets/bridge-labs.svg" width="100%" alt="Bridge Labs" /></a>
+<h3><a href="https://bridgelabs.tech/">Bridge Labs</a></h3>
+<p><b>For recruiters and job seekers</b></p>
+<p>Recruiters don't have time to speak to every applicant. I built an AI interviewer that holds a live conversation, asks follow-up questions and scores the answers, so recruiters know who to meet first. It screened over 200 candidates during my time there.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://www.mq45.com/"><img src="assets/mq45.svg" width="100%" alt="MQ45" /></a>
 <h3><a href="https://www.mq45.com/">MQ45</a></h3>
-<p>Financial technology product for traders.</p>
-<p><b>Contribution:</b> co-founder and CTO; developed the AI agent behind the product.</p>
+<p><b>For traders</b></p>
+<p>Traders often repeat the same mistakes without noticing. As co-founder and CTO, I built the platform that reads their real trading data, and the AI coach that shows them which habits to fix.</p>
 </td>
 </tr>
 </table>
@@ -76,15 +82,18 @@ Full-stack AI engineer with five years of commercial experience delivering produ
 | **AI** | OpenAI, Google Gemini, Azure AI Foundry, retrieval-augmented generation (RAG), AI agents |
 | **Frontend** | TypeScript, React, Next.js |
 | **Backend** | Node.js, NestJS, Python, PostgreSQL, MongoDB, Redis, RabbitMQ |
-| **Cloud and DevOps** | AWS, Google Cloud, Azure, Docker, CI/CD, monitoring |
-| **Security** | OWASP ZAP assessments, application hardening |
+| **Cloud and DevOps** | AWS, Google Cloud, Azure, Docker, CI/CD, GitHub Actions, monitoring and observability |
+| **3D and VR** | Unity, C#, Meta Quest |
+| **Security** | Docker image scanning (secrets and CVEs), OWASP ZAP assessments, application hardening |
 
 ## Additional projects
 
-- **[JobsByUs](https://jobsbyus.com/):** led a team of three engineers to launch a commercial job portal and operated it for a year.
-- **Lead generation system:** developed an AI pipeline that finds and qualifies sales leads and records them in the CRM. Delivered the first version in approximately four weeks.
-- **Production infrastructure:** migrated a client application to a secure, monitored hosting environment with encrypted storage.
-- **Virtual reality application:** resolved critical input faults in a Unity application and deployed its multiplayer server with Docker.
+- **AI lead generator, for sales teams:** the team at Bridge Labs was losing most of a day to researching prospects by hand. I built an AI pipeline that finds potential customers, qualifies them and sends the best ones straight to the CRM. The first version was live in about four weeks.
+- **Virtual reality learning, for Ambylon:** Ambylon was bringing its learning platform into VR and had a launch to meet. I joined the VR team for three months, working in Unity and C#. I fixed the faults that stopped people from clicking and typing inside the headset, and set up the multiplayer server with Docker.
+- **Stevens Driving School platform:** I designed and built this on my own, and I run it in production. Students sign off their lessons and pay online, and the school manages instructor hours, expenses and payments in one place. It has processed nearly 2,000 successful payments.
+- **[JobsByUs](https://jobsbyus.com/), for job seekers and employers:** I led a team of three engineers that took this job portal from an idea to a live product, then ran it for a year.
+
+Most of my work is in private company repositories. I'm happy to walk through the architecture and the decisions behind any of it.
 
 ## Education
 
