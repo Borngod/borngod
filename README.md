@@ -34,7 +34,7 @@ I'm a full-stack engineer with five years of experience building products across
 <a href="https://www.mq45.com/"><img src="assets/mq45.png" width="100%" alt="MQ45 website" /></a>
 <h3><a href="https://www.mq45.com/">MQ45</a></h3>
 <p><b>For traders</b></p>
-<p>Traders often repeat the same mistakes without noticing. As co-founder and CTO, I built the platform that reads their real trading data, and the AI coach that shows them which habits to fix.</p>
+<p>An AI agent that watches your trades. It connects to your MetaTrader 5 or cTrader account, warns you when a trade is putting your account at risk, and tells you what to do about it.</p>
 </td>
 </tr>
 </table>
