@@ -1,16 +1,61 @@
-<img src="assets/header.svg" width="100%" alt="Bernard Appiah, Full-Stack AI Engineer, Accra, Ghana" />
+<img src="assets/header.svg" width="100%" alt="Bernard Appiah, Full-Stack Engineer. I build AI agents and AI apps. Accra, Ghana" />
 
-I'm a full-stack AI engineer with five years of experience building products across hiring, finance, education and now music.
-
-I led a team of three that took a job portal from an idea to a live product, then co-founded a fintech platform as CTO to help traders spot the mistakes costing them money. From there, I moved into AI. I built an AI course generator for a learning management system (LMS), where writing a single course by hand used to take hours. It has now generated over 500 courses. Then I built an AI interviewer that screened over 200 job candidates. I recently built the system a driving school runs on, covering its lessons, instructors and payments, and it has processed over GHS 3.8 million so far.
-
-Right now, my focus is independent artists on the come-up. They can make a great song, but many don't know where to promote it, what to post or how to plan a release. Very few AI tools are built to help musicians, so that's what I'm building at Tunepact, from song analysis and lyrics to cover art and lyric videos. Next is an AI agent that will act as their music manager.
-
-None of this helps anyone if it goes down or leaks their data, so I handle the DevOps too. I build the CI/CD pipelines that take code from development to production, scan Docker images for leaked secrets and known vulnerabilities (CVEs), and monitor uptime, logs and server resources once the app is live.
+I'm a full-stack engineer with five years of experience building products across hiring, finance, education, e-commerce, events, sales and marketing, and now music. Right now, I'm building AI tools for independent artists at Tunepact.
 
 **Available for full-stack, AI and platform engineering roles. Remote, in Accra, or open to relocation.**
 
 [appiahbernard42@gmail.com](mailto:appiahbernard42@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bernard-appiah360)
+
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://tunepact.com/"><img src="assets/tunepact.png" width="100%" alt="Tunepact website" /></a>
+<h3><a href="https://tunepact.com/">Tunepact</a></h3>
+<p><b>For independent artists</b></p>
+<p>Many artists make a great song and don't know where to promote it or what to post. I'm building the AI that guides them. Its Song DNA tool analyses a track and shows who it's likely to reach, and 157 artists have used it on over 500 songs. I also built the Stripe payments, from subscriptions to paying creators out. Next is an AI agent that works as their music manager.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://ambylon.com/"><img src="assets/ambylon-craft.png" width="100%" alt="Ambylon Craft website" /></a>
+<h3><a href="https://ambylon.com/">Ambylon Craft</a></h3>
+<p><b>For tutors and training teams</b></p>
+<p>Tutors use it to make the courses on Ambylon, a learning platform. Writing one by hand takes hours, so I built the AI course generator. It builds the course in stages, and at each stage the tutor can change it or ask the AI to redo it. It has generated over 500 courses.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bridgelabs.tech/"><img src="assets/bridge-labs.png" width="100%" alt="Bridge Labs website" /></a>
+<h3><a href="https://bridgelabs.tech/">Bridge Labs</a></h3>
+<p><b>For recruiters and job seekers</b></p>
+<p>Recruiters don't have time to speak to every applicant. I was part of the team behind this hiring platform, and I built its AI interviewer. It holds a live conversation, asks follow-up questions and scores the answers. It screened over 200 candidates during my time there.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.mq45.com/"><img src="assets/mq45.png" width="100%" alt="MQ45 website" /></a>
+<h3><a href="https://www.mq45.com/">MQ45</a></h3>
+<p><b>For traders</b></p>
+<p>Traders often repeat the same mistakes without noticing. As co-founder and CTO, I built the platform that reads their real trading data, and the AI coach that shows them which habits to fix.</p>
+</td>
+</tr>
+</table>
+
+### More projects
+
+- **[Luminevent](https://www.luminevent.com/):** people find events and buy tickets on it, and organisers sell tickets, manage orders and scan guests in. I'm the lead full-stack developer. I help build the platform and take care of the deployment, CI/CD and code reviews.
+- **Driving school system, for a school in Ghana:** I worked with another developer to build the system the school runs on. Students sign off their lessons on it, and the school keeps track of instructors, expenses and payments. It has handled over 1,900 payments so far.
+- **AI lead generator, for the sales team at Bridge Labs:** they were losing most of a day to researching prospects by hand. I built an AI pipeline that finds potential customers, qualifies them and sends the best ones to the CRM.
+- **Virtual reality learning, for Ambylon:** I fixed the faults that stopped people from clicking and typing inside the headset, and set up the multiplayer server. Built with Unity and C#.
+- **Online store, for a client at XCelsz:** I built the backend with Node.js and MySQL, including the Stripe payments, and automated the tests and deploys.
+- **JobsByUs, a job portal:** I led a team of three engineers that took it from an idea to a live product, then ran it for a year.
+
+Most of this is in private company repositories, but I'm happy to walk you through how any of it works.
+
+## What I do
+
+- **Full-stack products:** I build the whole thing, from the pages people use to the APIs, databases and payments behind them.
+- **AI agents and AI apps:** I build AI that does a real job inside a product, like running an interview or creating a course.
+- **DevOps:** I build the pipelines that take code from development to production, then monitor uptime, logs and server resources once it's live.
+- **Security:** my degree is in cybersecurity, so I make security part of my everyday software development. I scan Docker images for leaked secrets and known vulnerabilities before they go out.
 
 ## Core stack
 
@@ -31,70 +76,16 @@ None of this helps anyone if it goes down or leaks their data, so I handle the D
 <img src="assets/stack/azure.svg" width="105" alt="Azure" />
 </p>
 
-## Selected products
+## AI stack
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://tunepact.com/"><img src="assets/tunepact.svg" width="100%" alt="Tunepact" /></a>
-<h3><a href="https://tunepact.com/">Tunepact</a></h3>
-<p><b>For independent artists on the come-up</b></p>
-<p>A new artist can have a great song and still not know where to promote it or what to post. I'm building the AI that guides them. Song DNA analyses a track and shows who it's likely to reach. Other tools help them write lyrics and create cover art and lyric videos, and a smart calendar reminds them what to do and when. Next is an AI agent that works as their music manager.</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://app.craft.ambylon.com/"><img src="assets/ambylon-craft.svg" width="100%" alt="Ambylon Craft" /></a>
-<h3><a href="https://app.craft.ambylon.com/">Ambylon Craft</a></h3>
-<p><b>For course creators and training teams</b></p>
-<p>Writing a course by hand takes hours. I built the AI engine that turns one prompt into a complete course, so authors start with a full draft they can edit and publish. It has generated over 500 courses.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://bridgelabs.tech/"><img src="assets/bridge-labs.svg" width="100%" alt="Bridge Labs" /></a>
-<h3><a href="https://bridgelabs.tech/">Bridge Labs</a></h3>
-<p><b>For recruiters and job seekers</b></p>
-<p>Recruiters don't have time to speak to every applicant. I built an AI interviewer that holds a live conversation, asks follow-up questions and scores the answers, so recruiters know who to meet first. It screened over 200 candidates during my time there.</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://www.mq45.com/"><img src="assets/mq45.svg" width="100%" alt="MQ45" /></a>
-<h3><a href="https://www.mq45.com/">MQ45</a></h3>
-<p><b>For traders</b></p>
-<p>Traders often repeat the same mistakes without noticing. As co-founder and CTO, I built the platform that reads their real trading data, and the AI coach that shows them which habits to fix.</p>
-</td>
-</tr>
-</table>
+<p>
+<img src="assets/stack/openai.svg" width="105" alt="OpenAI" />
+<img src="assets/stack/claude.svg" width="105" alt="Claude" />
+<img src="assets/stack/gemini.svg" width="105" alt="Google Gemini" />
+<img src="assets/stack/azureai.svg" width="105" alt="Azure AI Foundry" />
+<img src="assets/stack/rag.svg" width="105" alt="Retrieval-augmented generation (RAG)" />
+<img src="assets/stack/aiagents.svg" width="105" alt="AI agents" />
+<img src="assets/stack/claudecode.svg" width="105" alt="Claude Code" />
+</p>
 
-## Professional experience
-
-| Period | Company | Role |
-|---|---|---|
-| Aug 2026 – Present | Tunepact | Full-Stack AI Engineer (contract) |
-| Feb 2025 – May 2026 | Bridge Labs | Software Engineering Consultant (contract) |
-| Jan 2025 – Aug 2026 | Code Raccoon (Ambylon) | Full-Stack Engineer |
-| From Jan 2024 | 8th Wonder, later MQ45 | Co-founder and CTO |
-| Nov 2023 – Oct 2024 | BRICS Africa | Lead Engineer |
-| Jun 2021 – Dec 2024 | XcelSz | Software Engineer (part-time contract) |
-
-## Technical skills
-
-| Area | Technologies |
-|---|---|
-| **AI** | OpenAI, Google Gemini, Azure AI Foundry, retrieval-augmented generation (RAG), AI agents |
-| **Frontend** | TypeScript, React, Next.js |
-| **Backend** | Node.js, NestJS, Python, PostgreSQL, MongoDB, Redis, RabbitMQ |
-| **Cloud and DevOps** | AWS, Google Cloud, Azure, Docker, CI/CD, GitHub Actions, monitoring and observability |
-| **3D and VR** | Unity, C#, Meta Quest |
-| **Security** | Docker image scanning (secrets and CVEs), OWASP ZAP assessments, application hardening |
-
-## Additional projects
-
-- **AI lead generator, for sales teams:** the team at Bridge Labs was losing most of a day to researching prospects by hand. I built an AI pipeline that finds potential customers, qualifies them and sends the best ones straight to the CRM. The first version was live in about four weeks.
-- **Virtual reality learning, for Ambylon:** Ambylon was bringing its learning platform into VR and had a launch to meet. I joined the VR team for three months, working in Unity and C#. I fixed the faults that stopped people from clicking and typing inside the headset, and set up the multiplayer server with Docker.
-- **Stevens Driving School platform:** I designed and built this on my own, and I run it in production. Students sign off their lessons and pay online, and the school manages instructor hours, expenses and payments in one place. It has processed nearly 2,000 successful payments.
-- **[JobsByUs](https://jobsbyus.com/), for job seekers and employers:** I led a team of three engineers that took this job portal from an idea to a live product, then ran it for a year.
-
-Most of my work is in private company repositories. I'm happy to walk through the architecture and the decisions behind any of it.
-
-## Education
-
-**BTech, Cybersecurity**, Accra Technical University
+I also work with Stripe, Paystack, MySQL, Pinecone, OpenAI Whisper, GitHub Actions, and Unity with C#.
